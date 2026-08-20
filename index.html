@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Личный сайт Люции Махмутовой — учителя и автора материалов для уроков.">
+<title>Люция Махмутова — учитель и автор материалов</title>
+<style>
+:root{--paper:#f5f4f2;--paper2:#ffe3e7;--ink:#171615;--muted:#68635f;--line:#cbc9c6;--accent:#ff351d;--green:#55c94d;--pink:#ff8194;--orange:#ff6a16;--soft:#ffd2da;--gray:#8d8d8d;--white:#fff;--page:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+img{display:block;max-width:100%}a{color:inherit}h1,h2,h3,p{margin-top:0}
+.header{position:sticky;top:0;z-index:10;border-bottom:1px solid #17161529;background:#f4f2eff0;backdrop-filter:blur(12px)}
+.nav,.hero,.inner,.footer-inner{width:min(calc(100% - 40px),var(--page));margin-inline:auto}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{flex:0 0 auto;font:700 1.05rem Georgia,"Times New Roman",serif;text-decoration:none}.brand:after{content:"";width:9px;height:9px;margin-left:8px;display:inline-block;border-radius:50%;background:var(--pink)}
+.menu{margin:0;padding:0;display:flex;gap:clamp(18px,3vw,38px);list-style:none}
+.menu a{padding-block:8px;color:var(--muted);font-size:.78rem;font-weight:700;letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
+.menu a:hover,.menu a:focus-visible{color:var(--accent)}
+main{overflow:hidden}
+.hero{min-height:calc(100vh - 72px);padding-block:clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,1.16fr) minmax(320px,.84fr);align-items:center;gap:clamp(40px,7vw,96px)}
+.eyebrow{margin-bottom:20px;color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+h1{max-width:760px;margin-bottom:28px;font:400 clamp(4rem,9.2vw,8.2rem)/.83 Georgia,"Times New Roman",serif;letter-spacing:-.065em}
+h1 span{display:block;margin-left:clamp(20px,5vw,72px);max-width:100%;color:var(--accent);font-size:.78em;font-style:italic;white-space:nowrap}
+.hero-copy{max-width:580px;margin-bottom:34px;font-size:clamp(1.08rem,1.7vw,1.32rem)}
+.button{min-height:48px;padding:13px 22px;display:inline-flex;align-items:center;border:1px solid var(--accent);border-radius:999px;background:var(--accent);color:var(--white);font-size:.8rem;font-weight:800;letter-spacing:.08em;text-decoration:none;text-transform:uppercase;transition:.18s ease}
+.button:hover,.button:focus-visible{background:transparent;color:var(--accent);transform:translateY(-2px)}
+.portrait{position:relative;align-self:stretch;min-height:620px}
+.portrait:before{content:"";position:absolute;inset:7% -8% -5% 16%;z-index:-1;border-radius:50% 50% 8px 8px;background:var(--soft)}.portrait:after{content:"";position:absolute;left:-46px;top:18%;z-index:2;width:104px;height:42px;border-radius:50%;background:var(--green);transform:rotate(-7deg);mix-blend-mode:multiply}
+.portrait img{width:100%;height:100%;min-height:620px;object-fit:cover;object-position:center 28%;filter:saturate(.72) contrast(1.03)}
+.art-band{padding:52px 0;background:var(--gray);border-block:1px solid #777}
+.art-panels{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,84px)}
+.art-panel{width:100%;height:auto;background:#fff;box-shadow:10px 12px 0 #727272}
+.art-panel path{fill:none;stroke:var(--ink);stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+.section{padding-block:clamp(76px,10vw,144px);border-top:1px solid var(--line)}
+#about .number{color:var(--green)}#materials .number{color:var(--accent)}#contacts .number{color:var(--orange)}
+.heading{margin-bottom:clamp(48px,7vw,88px);display:grid;grid-template-columns:80px 1fr;gap:24px}
+.number{padding-top:12px;color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.14em}
+h2{margin-bottom:0;font:400 clamp(3rem,7vw,6.7rem)/.95 Georgia,"Times New Roman",serif;letter-spacing:-.045em}
+.about-grid,.contact-grid{display:grid;grid-template-columns:minmax(220px,.7fr) minmax(0,1.3fr);gap:clamp(36px,8vw,120px)}
+.lead{font:400 clamp(1.65rem,3vw,2.65rem)/1.18 Georgia,"Times New Roman",serif}
+.role-list,.contact-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.role-list li{padding-block:15px;display:flex;justify-content:space-between;border-bottom:1px solid var(--line);font-weight:700}
+.role-list span{color:var(--accent);font-size:.78rem;letter-spacing:.1em}
+.placeholder{padding:5px 8px;background:#f3d45c;color:#241f0e;font-weight:800;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.approach{position:relative;overflow:hidden;background:var(--ink);color:var(--white)}.approach:after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:var(--green)}.approach .inner{position:relative;z-index:1}
+.approach .number{color:var(--soft)}
+.approach-box{max-width:820px;margin-left:auto;padding:clamp(26px,5vw,56px);border:1px solid #ffffff52;color:#efece8}
+.approach-box p:last-child{margin-bottom:0}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;border:1px solid var(--line);background:var(--line)}
+.project{min-height:360px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;background:var(--paper)}
+.project-index{margin-bottom:72px;color:var(--accent);font-size:.78rem;font-weight:800;letter-spacing:.16em}
+h3{margin-bottom:18px;font:400 clamp(1.55rem,2.5vw,2.25rem)/1.1 Georgia,"Times New Roman",serif}
+.project p:last-child{margin-top:auto;margin-bottom:0;color:var(--muted)}.project:nth-child(1){border-top:9px solid var(--accent)}.project:nth-child(2){border-top:9px solid var(--green)}.project:nth-child(3){border-top:9px solid var(--pink)}
+.contact{background:var(--paper2)}
+.contact-intro{max-width:430px;font:400 clamp(1.5rem,2.6vw,2.3rem)/1.2 Georgia,"Times New Roman",serif}
+.contact-list a{padding:24px 4px;display:grid;grid-template-columns:110px 1fr auto;align-items:center;gap:16px;border-bottom:1px solid var(--line);text-decoration:none}
+.contact-label{color:var(--muted);font-size:.76rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.contact-value{overflow-wrap:anywhere;font:400 clamp(1.05rem,2vw,1.5rem) Georgia,"Times New Roman",serif}
+.contact-list a:hover .contact-value,.contact-list a:focus-visible .contact-value{color:var(--accent)}.contact-list li:nth-child(1) .arrow{color:var(--accent)}.contact-list li:nth-child(2) .arrow{color:var(--green)}
+.arrow{font-size:1.5rem}
+footer{padding-block:28px;background:var(--ink);color:#ffffffb3}
+.footer-inner{display:flex;justify-content:space-between;gap:24px;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+:focus-visible{outline:3px solid #c58b61;outline-offset:4px}
+@media(max-width:900px){
+.nav{min-height:86px;padding-block:15px 10px;align-items:flex-start;flex-direction:column;gap:4px}
+.menu{width:100%;gap:22px;overflow-x:auto;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}.menu a{white-space:nowrap}
+.hero{min-height:auto;grid-template-columns:1fr}.portrait{width:92%;max-width:600px;min-height:620px;margin-left:auto}
+.projects{grid-template-columns:1fr}.project{min-height:280px}.project-index{margin-bottom:48px}.art-band{padding-block:36px}
+}
+@media(max-width:640px){
+html{scroll-padding-top:112px}.nav,.hero,.inner,.footer-inner{width:min(calc(100% - 28px),var(--page))}
+h1{font-size:clamp(3.7rem,20vw,5.8rem)}h1 span{margin-left:0;font-size:.72em}
+.portrait,.portrait img{min-height:460px}.portrait{width:94%;margin-inline:auto}.portrait:before{inset:6% -5% -4% 12%}.portrait:after{left:-20px;width:76px;height:32px}.art-panels{grid-template-columns:1fr;gap:24px}
+.heading{grid-template-columns:48px 1fr;gap:10px}.number{padding-top:6px}
+.about-grid,.contact-grid{grid-template-columns:1fr}.contact-list a{grid-template-columns:1fr auto}.contact-label{grid-column:1/-1}.footer-inner{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="header">
+<nav class="nav" aria-label="Основное меню">
+<a class="brand" href="#top">Люция Махмутова</a>
+<ul class="menu">
+<li><a href="#about">Обо мне</a></li>
+<li><a href="#approach">Мой подход</a></li>
+<li><a href="#materials">Материалы</a></li>
+<li><a href="#contacts">Контакты</a></li>
+</ul>
+</nav>
+</header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+<div>
+<p class="eyebrow">Учитель · Автор материалов · Блогер</p>
+<h1 id="hero-title">Люция <span>Махмутова</span></h1>
+<p class="hero-copy">Личный сайт учителя и автора материалов для уроков. Для знакомства и профессионального общения с коллегами.</p>
+<a class="button" href="#materials">Смотреть проекты</a>
+</div>
+<div class="portrait">
+<img src="assets/photo.jpg" alt="Люция Махмутова" width="4160" height="6240">
+</div>
+</section>
+
+<div class="art-band" aria-hidden="true">
+<div class="inner art-panels">
+<svg class="art-panel" viewBox="0 0 520 190" role="img">
+<path d="M45 105 C80 76 102 137 138 101 S199 76 226 103 S285 137 313 96 S370 70 407 102 S452 103 478 83"/>
+<ellipse cx="118" cy="119" rx="44" ry="17" fill="#55c94d" transform="rotate(-5 118 119)"/>
+<ellipse cx="365" cy="70" rx="25" ry="35" fill="#ff8194" transform="rotate(25 365 70)"/>
+</svg>
+<svg class="art-panel" viewBox="0 0 520 190" role="img">
+<path d="M42 108 C77 72 101 123 135 102 S188 69 224 99 S274 129 302 92 S355 79 384 105 S436 116 478 74"/>
+<ellipse cx="128" cy="113" rx="46" ry="28" fill="#ff351d" transform="rotate(-8 128 113)"/>
+<ellipse cx="424" cy="70" rx="30" ry="16" fill="#ff6a16" transform="rotate(8 424 70)"/>
+</svg>
+</div>
+</div>
+
+<section class="section" id="about" aria-labelledby="about-title">
+<div class="inner">
+<div class="heading"><span class="number">01</span><h2 id="about-title">Обо мне</h2></div>
+<div class="about-grid">
+<p class="lead">Меня зовут Люция Махмутова. Я учитель, автор материалов для уроков и блогер.</p>
+<div>
+<ul class="role-list" aria-label="Профессиональные роли">
+<li>Учитель <span>01</span></li>
+<li>Автор материалов <span>02</span></li>
+<li>Блогер <span>03</span></li>
+</ul>
+<p style="margin-top:28px"><span class="placeholder">[добавить информацию об опыте и образовании]</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section approach" id="approach" aria-labelledby="approach-title">
+<div class="inner">
+<div class="heading"><span class="number">02</span><h2 id="approach-title">Мой подход</h2></div>
+<div class="approach-box">
+<p class="lead">Здесь можно коротко рассказать о принципах вашей работы с учениками и создания учебных материалов.</p>
+<p><span class="placeholder">[добавить информацию о подходе к работе]</span></p>
+</div>
+</div>
+</section>
+
+<section class="section" id="materials" aria-labelledby="materials-title">
+<div class="inner">
+<div class="heading"><span class="number">03</span><h2 id="materials-title">Авторские материалы</h2></div>
+<div class="projects">
+<article class="project"><p class="project-index">ПРОЕКТ 01</p><h3>Елена ЕГЭвна</h3><p>Личный ассистент учителя: готовые материалы для подготовки детей к ЕГЭ по русскому языку.</p></article>
+<article class="project"><p class="project-index">ПРОЕКТ 02</p><h3>Материалы для уроков литературы</h3><p>Готовые материалы для уроков литературы.</p></article>
+<article class="project"><p class="project-index">ПРОЕКТ 03</p><h3>Нейросети для учителя-словесника</h3><p>Мастерская «Нейросети для учителя-словесника».</p></article>
+</div>
+</div>
+</section>
+
+<section class="section contact" id="contacts" aria-labelledby="contacts-title">
+<div class="inner">
+<div class="heading"><span class="number">04</span><h2 id="contacts-title">Контакты</h2></div>
+<div class="contact-grid">
+<p class="contact-intro">Для профессионального общения и знакомства с моими проектами.</p>
+<ul class="contact-list">
+<li><a href="mailto:L.R.Mahmutova@yandex.ru"><span class="contact-label">Почта</span><span class="contact-value">L.R.Mahmutova@yandex.ru</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="https://t.me/trueteacher" target="_blank" rel="noopener noreferrer"><span class="contact-label">Telegram</span><span class="contact-value">@trueteacher</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="footer-inner"><span>Люция Махмутова</span><span>Учитель · Автор материалов</span></div></footer>
+</body>
+</html>
+
